@@ -1,0 +1,8 @@
+*.pt
+__pycache__/
+*.pyc
+venv/
+yolo-env/
+.DS_Store
+runs/
+*.mov
